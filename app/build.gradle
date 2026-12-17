@@ -1,0 +1,22 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'cn.skiplight.app'
+    compileSdk 34
+    packaging { jniLibs { useLegacyPackaging = true } }
+    defaultConfig {
+        applicationId 'cn.skiplight.app'
+        minSdk 30
+        targetSdk 34
+        versionCode 13
+        versionName '1.5.2'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+dependencies {
+    implementation 'com.google.mlkit:text-recognition-chinese:16.0.1'
+    implementation 'com.google.code.gson:gson:2.10.1'
+    testImplementation 'junit:junit:4.13.2'
+}

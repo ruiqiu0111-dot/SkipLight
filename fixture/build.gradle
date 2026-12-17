@@ -1,0 +1,12 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'cn.skiplight.fixture'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'cn.skiplight.fixture'
+        minSdk 30
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}

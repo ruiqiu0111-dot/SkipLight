@@ -1,0 +1,4 @@
+<resources>
+    <item name="splash_skip_label" type="id"/>
+    <item name="splash_skip_parent" type="id"/>
+</resources>

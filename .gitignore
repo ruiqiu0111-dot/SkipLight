@@ -1,0 +1,25 @@
+.gradle/
+**/build/
+local.properties
+*.keystore
+*.jks
+.idea/
+*.iml
+__pycache__/
+
+# Local signing material, release artifacts and machine-specific files
+*.p12
+*.pfx
+*.pem
+*.key
+*.apk
+*.aab
+*.idsig
+*.log
+.env
+.env.*
+keystore.properties
+signing.properties
+signing/
+local-pass
+captures/

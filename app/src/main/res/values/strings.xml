@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">轻跃</string>
+    <string name="service_intro">仅用于识别开屏广告并点击跳过。开启后可读取当前窗口和模拟点击。可选的图像识别与示范会在本机短暂截屏。识别可离线使用，点更新规则时联网。随时可在轻跃内暂停或在这里关闭。</string>
+    <style name="Theme.SkipLight" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#00775D</item>
+        <item name="android:windowBackground">#F5F7F4</item>
+        <item name="android:statusBarColor">#F5F7F4</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
